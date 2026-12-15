@@ -14,6 +14,16 @@ A place for people who use [MyLLM](https://apps.apple.com/gb/app/myllm-local-ai-
 | [General](https://github.com/TeamDzX/myllm-community/discussions/categories/general) | Anything else |
 | [Announcements](https://github.com/TeamDzX/myllm-community/discussions/categories/announcements) | Release news from the team |
 
+## iOS, Android and Mac
+
+The boards are shared across platforms, because most tips apply everywhere. Posts about one platform carry a label, and you can filter by it:
+
+- [iOS](https://github.com/TeamDzX/myllm-community/discussions?discussions_q=label%3AiOS) (iPhone and iPad)
+- [Android](https://github.com/TeamDzX/myllm-community/discussions?discussions_q=label%3AAndroid)
+- [Mac](https://github.com/TeamDzX/myllm-community/discussions?discussions_q=label%3AMac)
+
+Say which platform you're on when you post and we'll add the label.
+
 ## A few house rules
 
 - Be kind. Everyone here was new once.
